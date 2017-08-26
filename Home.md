@@ -22,12 +22,12 @@ Si vous ne connaissez pas tout ça, lisez mon prochain tutoriel sur comment util
 
 Entrant dans le vif du sujet, lorsque vous travailler en équipe sur un projet web, procédez ainsi : 
 
-1. **Etape 1 :** Installer composer
+**1.Etape 1 : Installer composer**
 
 Assurez vous que tout le monde dans l'équipe l'a bien installer (consulter la doc officièl)
 
 
-2. **Etape 2 :** Exclure le dossier /Vendor générer automatiquement du control de revision 
+**2.Etape 2 : Exclure le dossier /Vendor générer automatiquement du control de revision **
   
 Ce dossier contient les packages téléchargés par Composer. Il donc être exclu et chaque développeur doit maintenir sa propre copie de ce dossier dans son environnement locale. Il n'y a que le fichier _**composer.json**_ et _**composer.lock**_ qui doivent être commiter. (car cela ne servirait à rien de transférer et télécharger ce dossier à chaque modification car tout le monde on a dans son environnement). Pour ce faire, ajouter le tout simplement dans le fichier _**.gitignore**_ afin que git puisse l'ignorer. Il faut aussi exclure entre autre:
 
