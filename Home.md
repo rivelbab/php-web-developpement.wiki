@@ -55,7 +55,7 @@ Un petit exemple dans le cas de l'API Facebook php : (composer.json)
 Executer simplement(chacun dans son environnement) la commande suivante en ligne de commande : 
 `composer install --no-dev`. Composer va tout seul comme un grand télécharger et installer dans votre environnement local (dossier **Vendor**) tous les packages listés dans le fichier _composer.json _ 
 
-**Etape 5: Les membres de l'équipe peuvent à leur tour exécuter la commande: `composer install --no-dev` **
+**Etape 5: Les membres de l'équipe peuvent à leur tour exécuter la commande: `composer install --no-dev`**
 
 Dès lors que le fichier _composer.json_ est committé via git (voir ce que cela signifie sur 
 https://developer.github.com/v3/repos/commits/) tous les développeurs ayant accès au dépôt du projet (donc travaillant sur le projet) peuvent installer les packages sur leur machine respective en exécutant la commande.
