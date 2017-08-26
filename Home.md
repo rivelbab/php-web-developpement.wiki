@@ -27,7 +27,7 @@ Entrant dans le vif du sujet, lorsque vous travailler en équipe sur un projet w
 Assurez vous que tout le monde dans l'équipe l'a bien installer (consulter la doc officièl)
 
 
-**Etape 2 : Exclure le dossier /Vendor générer automatiquement du control de revision **
+**Etape 2 : Exclure le dossier /Vendor générer automatiquement du control de revision**
   
 Ce dossier contient les packages téléchargés par Composer. Il donc être exclu et chaque développeur doit maintenir sa propre copie de ce dossier dans son environnement locale. Il n'y a que le fichier _**composer.json**_ et _**composer.lock**_ qui doivent être commiter. (car cela ne servirait à rien de transférer et télécharger ce dossier à chaque modification car tout le monde on a dans son environnement). Pour ce faire, ajouter le tout simplement dans le fichier _**.gitignore**_ afin que git puisse l'ignorer. Il faut aussi exclure entre autre:
 
@@ -37,7 +37,7 @@ Ce dossier contient les packages téléchargés par Composer. Il donc être excl
 * /bower_components (contient les packages téléchargés par bower : Gestionnaire de packages du front-end)
 * /node_modules (contient les packages téléchargés par NPM, ce dossier peut être lourd à la fin)
 
-**Etape 3 : Création du fichier _composer.json_ **
+**Etape 3 : Création du fichier _composer.json_**
 
 le but de composer c'est de gérer les dépendances des packages. concrètement, dans un projet, on est souvent amené à utiliser les packages déjà existant, car on n'aime pas réinventer la roue en informatique.  S'il y à déjà un script qui fait très bien ce que tu veux faire dans ton application, autant l'intégrer si son créateur l'autorise. par exemple l'API php de Facebook, on ne va plus le recréer puisque Facebook l'a déjà fait pour nous et nous permet de l'utiliser gratuitement alors on se moment on l'intègre directement, c'est aussi souvent le cas avec les script comme le routage, la validation des données, les formulaires, plusieurs classe existent déjà qui gèrent très bien ses problématiques donc on va les utiliser dans notre application pour aller vite. 
 
@@ -60,7 +60,7 @@ Executer simplement(chacun dans son environnement) la commande suivante en ligne
 Dès lors que le fichier _composer.json_ est committé via git (voir ce que cela signifie sur 
 https://developer.github.com/v3/repos/commits/) tous les développeurs ayant accès au dépôt du projet (donc travaillant sur le projet) peuvent installer les packages sur leur machine respective en exécutant la commande.
 
-**Etape 6 : Forcer l'optimisation du chargeur automatique (**autoload**) **
+**Etape 6 : Forcer l'optimisation du chargeur automatique (**autoload**)**
 
 Il est possible d'obtenir un **autoload** optimisé en ajoutant le paramètre ci-dessous dans le fichier _composer.json_
 
@@ -79,11 +79,11 @@ Il est possible d'obtenir un **autoload** optimisé en ajoutant le paramètre ci
  
 Je vous recommande d'utiliser _versioneye.com_, vous suivez les packages utilisés par votre application et à chaque fois  qu'il y a des mises à jour disponibles il vous envoie un mail de notification; cela vous permet de rester à jour.
  
-**Etape 8 : Vérifier pour connaitre les éventuels ou possibles failles de sécurité **
+**Etape 8 : Vérifier pour connaitre les éventuels ou possibles failles de sécurité**
  
 La sécurité c'est très important, personnellement j'y accorde une place de choix. Je vous recommande donc d'utiliser https://security.sensiolabs.org/, vous pourriez uploader votre fichier _composer.lock_ et vous serez toute suite avertie en cas de possible failles de sécurité pour les packages que vous utilisez dans votre application.
 
-**Etape 9 : Interagir  avec les outils d’automatisation **
+**Etape 9 : Interagir  avec les outils d’automatisation**
 
 **Grunt** et **Gulp **par exemple sont des _build tools_, utilisé pour automatiser les taches communes et récurrentes. comme minifier les scripts, optimiser les images, minifier les css, compiler les Less/Sass/Stylus. 
 
